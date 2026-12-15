@@ -15,6 +15,8 @@ npm start
 
 Run `nix-shell` again whenever you open a new terminal. The same shell can be
 used to install and run the server dependencies from the `server` directory.
+The `.nvmrc` also asks deployment platforms such as Cloudflare Pages to use
+the compatible Node version instead of their newer default.
 
 ## Available Scripts
 
