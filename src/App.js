@@ -199,7 +199,6 @@ class App extends Component {
     let isShuffled = (queryString.get('shuffle') === "") || (shuffleInMatch);
 
     if(queryString.get('queue')) {
-      let version = queryString.get("v");
       let queue = queryString.get("queue").split(",");
       queue = queue.map(song => song.replaceAll("_"," "));
       let inserts = [];
