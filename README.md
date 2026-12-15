@@ -2,6 +2,22 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Development environment
+
+This older project uses Create React App 4 and an npm v1 lockfile. To use its
+Node 14 / npm 6 toolchain with Nix, enter the project directory and run:
+
+```sh
+nix-shell
+npm ci
+npm start
+```
+
+Run `nix-shell` again whenever you open a new terminal. The same shell can be
+used to install and run the server dependencies from the `server` directory.
+The `.nvmrc` also asks deployment platforms such as Cloudflare Pages to use
+the compatible Node version instead of their newer default.
+
 ## Available Scripts
 
 In the project directory, you can run:
